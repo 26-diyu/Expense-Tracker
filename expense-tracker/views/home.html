@@ -1,0 +1,59 @@
+<div class="container mt-4">
+
+    <h3>Welcome {{currentUser}} 👋</h3>
+    
+    <div class="row mt-4">
+    
+    <div class="col-md-4">
+    <div class="card bg-success text-white p-3">
+    <h5>Total Income</h5>
+    <h3>₹{{totalIncome}}</h3>
+    </div>
+    </div>
+    
+    <div class="col-md-4">
+    <div class="card bg-danger text-white p-3">
+    <h5>Total Expense</h5>
+    <h3>₹{{totalExpense}}</h3>
+    </div>
+    </div>
+    
+    <div class="col-md-4">
+    <div class="card bg-primary text-white p-3">
+    <h5>Balance</h5>
+    <h3>₹{{balance}}</h3>
+    </div>
+    </div>
+    
+    </div>
+    
+    
+    <div class="card text-center p-3">
+        <h4>Savings Rate</h4>
+    
+        <h2 ng-class="{
+            'text-success': savingsRate > 20,
+            'text-warning': savingsRate <= 20 && savingsRate > 0,
+            'text-danger': savingsRate <= 0
+        }">
+            {{savingsRate}} %
+        </h2>
+    </div>
+    
+    
+    <div class="mt-4">
+    
+    <a href="#!/transactions" class="btn btn-primary">
+    + Add Transaction
+    </a>
+    
+    </div>
+    
+    
+    <div class="alert alert-info mt-4">
+    
+    💡 Tip: Save at least 20% of your income every month.
+    
+    </div>
+    
+    </div>

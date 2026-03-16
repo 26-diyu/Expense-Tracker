@@ -1,0 +1,150 @@
+body{
+    background:#f4f6fb;
+    font-family:'Segoe UI',sans-serif;
+    }
+    
+    /* Navbar */
+    
+    .custom-navbar{
+    background:linear-gradient(90deg,#1d2671,#c33764);
+    padding:12px;
+    }
+    
+    .logo{
+    font-size:22px;
+    font-weight:bold;
+    }
+    
+    /* Cards */
+    
+    .card{
+    border:none;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    padding:20px;
+    background:white;
+    }
+    
+    /* Dashboard cards */
+    
+    .dashboard{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+    margin-top:20px;
+    }
+    
+    .stat-card{
+    padding:25px;
+    border-radius:12px;
+    color:white;
+    font-size:20px;
+    font-weight:bold;
+    text-align:center;
+    }
+    
+    .income-card{
+    background:#28a745;
+    }
+    
+    .expense-card{
+    background:#dc3545;
+    }
+    
+    .balance-card{
+    background:#007bff;
+    }
+    
+    /* Transactions */
+    
+    .transaction-table{
+    margin-top:20px;
+    }
+    
+    .transaction-table th{
+    background:#1d2671;
+    color:white;
+    }
+    
+    .delete-btn{
+    background:#dc3545;
+    border:none;
+    color:white;
+    padding:5px 12px;
+    border-radius:5px;
+    }
+    
+    .delete-btn:hover{
+    background:#b02a37;
+    }
+
+    .dashboard-container{
+        padding:20px;
+        }
+        
+        .dashboard-card{
+        padding:30px;
+        border-radius:12px;
+        color:white;
+        text-align:center;
+        box-shadow:0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .income-card{
+        background:linear-gradient(135deg,#28a745,#6bd66b);
+        }
+        
+        .expense-card{
+        background:linear-gradient(135deg,#dc3545,#ff6b6b);
+        }
+        
+        .balance-card{
+        background:linear-gradient(135deg,#007bff,#5aa8ff);
+        }
+        
+        .dashboard-card h2{
+        font-size:35px;
+        margin-top:10px;
+        }
+
+    .stat-card{
+        padding:20px;
+        border-radius:10px;
+        color:white;
+        text-align:center;
+        }
+        
+        .income{
+        background:#28a745;
+        }
+        
+        .expense{
+        background:#dc3545;
+        }
+        
+        .balance{
+        background:#007bff;
+        }
+        
+        .savings{
+        background:#6f42c1;
+        }
+    .auth-container{
+
+        height:80vh;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        background:#f4f6fb;
+        
+        }
+         
+        .auth-card{
+        
+        width:350px;
+        padding:30px;
+        background:white;
+        border-radius:10px;
+        box-shadow:0 5px 20px rgba(0,0,0,0.1);
+        
+        }

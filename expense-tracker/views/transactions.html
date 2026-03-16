@@ -1,0 +1,61 @@
+<div class="container mt-4">
+
+    <h3>Add Transaction</h3>
+    
+    <!-- Expense Name Dropdown -->
+    
+    <select class="form-control mt-2" ng-model="newTransaction.title">
+    
+    <option value="">Select Category</option>
+    
+    <option>Food</option>
+    <option>Travel</option>
+    <option>Shopping</option>
+    <option>Rent</option>
+    <option>Entertainment</option>
+    <option>Bills</option>
+    <option>Salary</option>
+    <option>Freelance</option>
+    
+    </select>
+    
+    <input class="form-control mt-2" placeholder="Amount" ng-model="newTransaction.amount">
+    
+    <select class="form-control mt-2" ng-model="newTransaction.type">
+    
+    <option value="">Select Type</option>
+    <option value="income">Income</option>
+    <option value="expense">Expense</option>
+    
+    </select>
+    
+    <button class="btn btn-success mt-3" ng-click="addTransaction()">
+    Add Transaction
+    </button>
+    <h3 class="mt-4">Transactions</h3>
+
+    <table class="table table-bordered table-striped">
+    
+    <tr>
+    <th>Category</th>
+    <th>Amount</th>
+    <th>Type</th>
+    <th>Action</th>
+    </tr>
+    
+    <tr ng-repeat="t in transactions">
+    
+    <td>{{t.title}}</td>
+    <td>₹ {{t.amount}}</td>
+    <td>{{t.type}}</td>
+    
+    <td>
+    <button class="btn btn-danger btn-sm"
+    ng-click="deleteTransaction($index)">
+    Delete
+    </button>
+    </td>
+    
+    </tr>
+    
+    </table>
